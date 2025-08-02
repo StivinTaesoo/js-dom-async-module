@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: Robot, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container {
+    background: #fff;
+    width: 40%;
+    height: 80%;
+    border-radius: 12px;
+    padding: 2rem 3rem;
+}
+h1 {
+    text-transform: capitalize;
+    text-align: center;
+    color: #333;
+}
+hr {
+    width: 100%;
+    margin: 1rem auto;
+}
+ul {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+ul li {
+    list-style-type: disc;
+    color: #666;
+    cursor: pointer;
+}
+
+.task-holder {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.checkbox {
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.1);
+    cursor: pointer;
+}
+.checkbox:hover {
+    box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+    transition: 0.3s ease-in;
+}
+.checkbox .bi {
+    width: 80%;
+    height: 80%;
+    color: #fff;
+    display: none;
+}
+.checkbox.completed {
+    background: #667eea;
+}
+.checkbox.completed .bi {
+    display: block;
+}
+
+.task:hover {
+    color: #667eea;
+}
+.task.completed {
+    color: #667eea;
+}
+
+@media (max-width: 760px) {
+    .container {
+        width: 80%;
+        padding: 2rem;
+    }
+}
